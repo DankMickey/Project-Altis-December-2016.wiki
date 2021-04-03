@@ -1,0 +1,1 @@
+So, I was trying to use the files given, everything works until I try to join the server. I get an error in the console "ERROR: Client (127.0.0.1:59978, 1000000000): Ejecting client (122): False Cookie Specified. Gosh Darn Hacker!" Is there any way to fix this? 
